@@ -3,7 +3,7 @@
 Group Bukas: Delfin Marc, Cipriano Carl, Ricarte Kith
 
 Webcam -> MediaPipe Hands -> hand-landmark features -> sign segmentation -> LSTM/GRU (or SVM/RF
-baseline) -> on-screen text, top-3 guesses and offline speech.
+baseline) -> on-screen text and real-time guesses 
 
 Trained on **FSL-105** (Tupal & Cabatuan, De La Salle University): 105 Filipino Sign Language
 signs, about 20 four-second videos each, performed by adult deaf signers on a blue background.
