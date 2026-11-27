@@ -1,9 +1,9 @@
 # Real-Time Filipino Sign Language Recognition (FSL-105 + MediaPipe + LSTM)
 
-Group Bukas: Delfin Marc, Cipriano Carl, Ricarte Kith
+Group Bukasn: Delfin Marc, Cipriano Carl, Ricarte Kith
 
 Webcam -> MediaPipe Hands -> hand-landmark features -> sign segmentation -> LSTM/GRU (or SVM/RF
-baseline) -> on-screen text and real-time guesses 
+baseline) -> on-screen text, top-3 guesses and offline speech.
 
 Trained on **FSL-105** (Tupal & Cabatuan, De La Salle University): 105 Filipino Sign Language
 signs, about 20 four-second videos each, performed by adult deaf signers on a blue background.
@@ -12,7 +12,7 @@ License: CC BY 4.0 (give credit). https://data.mendeley.com/datasets/48y2y99mb9/
 
 ## Setup (Python 3.9-3.12)
 ```
-python -m venv .venv
+python -m venv venv
 venv\Scripts\activate            # Mac/Linux: source venv/bin/activate
 pip install -r requirements.txt
 ```
